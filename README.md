@@ -1,100 +1,121 @@
+<div align="center">
+
+<br />
+
 # ☕ Todo App
 
-Welcome to **Todo App** — a simple and stylish task management application built with React and Zustand.
-This project features **multiple themes**, **local storage persistence**, and a **clean, responsive design**.
+### _A calm to-do list with four moods_
+
+<br />
+
+![React](https://img.shields.io/badge/React-19-C4A484?style=flat-square&logo=react&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-5-C4A484?style=flat-square)
+![Styled Components](https://img.shields.io/badge/Styled%20Components-6-4A3728?style=flat-square&logo=styledcomponents&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-4A3728?style=flat-square&logo=vite&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-Deployed-C4A484?style=flat-square&logo=netlify&logoColor=white)
+
+<br />
+
+> A simple and friendly task list. Add a task, tick it off,
+> and **change the theme to match your day**.
+
+<br />
+
+🌐 **Live demo →** [todo-zustand.netlify.app](https://todo-zustand.netlify.app/)
+
+<br />
+
+🎓 _Built during the **Technigo JavaScript Development Bootcamp**._
+
+<br />
+
+![Todo App, coffee theme](docs/images/todo.jpg)
+
+<br />
+
+</div>
 
 ---
 
-## 🔗 Demo
+## ✨ Features
 
-Check out the project live: [Todo App on Netlify](https://todo-zustand.netlify.app/)
-
----
-
-## 🚀 Features
-
-- ✅ **Add, remove, and toggle tasks** — simple task management
-- 🎨 **4 unique themes** — Coffee (light), Dark, Banana, Sky
-- 💾 **Local storage** — your tasks persist after refresh
-- ⏰ **Timestamps** — see when each task was created
-- 🔍 **Filters** — view All, Active, or Completed tasks
-- ✔️ **Complete All** — mark all tasks as done with one click
-- 📱 **Responsive design** — works on desktop, tablet, and mobile
+- **✅ Tasks** — add, complete and delete
+- **🎨 Four themes** — Coffee, Dark, Banana and Sky
+- **🔍 Filters** — all, active or completed
+- **✔️ Complete all** — finish the list with one click
+- **⏰ Timestamps** — see when a task was added
+- **💾 Saved list** — your tasks stay after a refresh
+- **📱 Responsive** — desktop, tablet and mobile
 
 ---
 
-## 📦 Tech Stack
+## 🧰 Tools & Tech Stack
 
-- **React 19** — UI library
-- **Zustand** — state management
-- **styled-components** — CSS-in-JS styling
-- **date-fns** — date formatting
-- **Vite** — build tool
+| Layer        | Tools                  |
+| ------------ | ---------------------- |
+| **Frontend** | React 19               |
+| **State**    | Zustand with `persist` |
+| **Styling**  | styled-components 6    |
+| **Dates**    | `date-fns`             |
+| **Build**    | Vite 6                 |
+| **Hosting**  | Netlify                |
 
 ---
 
-## 📂 File Structure
+## 📁 Project Structure
 
 ```
-📂 src/
-  📂 components/
-    AddTask.jsx       # Form to add new tasks
-    Button.jsx        # Reusable button component
-    DarkModeToggle.jsx # Theme switcher
-    EmptyState.jsx    # Empty state with theme-specific content
-    Filter.jsx        # All/Active/Completed filters
-    Header.jsx        # Title, counter, Complete All button
-    TaskItem.jsx      # Individual task card
-    TaskList.jsx      # List of tasks
-  📂 stores/
-    useTaskStore.js   # Zustand store with persist
-  App.jsx             # Main app component
-  GlobalStyles.js     # Global styles and themes
-  main.jsx            # Entry point
+js-project-todo/
+└── src/
+    ├── components/          # Tasks, filters, header, theme switch
+    ├── stores/
+    │   └── useTaskStore.js  # All tasks and actions
+    ├── GlobalStyles.js      # Themes
+    └── App.jsx
 ```
+
+---
+
+## 🚀 Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KausarShangareeva/js-project-todo.git
+cd js-project-todo
+```
+
+**2. Install dependencies**
+
+```bash
+npm install
+```
+
+**3. Run the dev server**
+
+```bash
+npm run dev
+```
+
+Open **http://localhost:5173**
 
 ---
 
 ## 🎨 Themes
 
-| Theme  | Icon | Description |
-|--------|------|-------------|
-| Coffee | ☕   | Warm, cozy light theme |
-| Dark   | 🌙   | Easy on the eyes at night |
-| Banana | 🍌   | Bright and cheerful yellow |
-| Sky    | 🪐   | Dreamy sunset gradient |
+| Theme  | Icon | Mood                      |
+| ------ | ---- | ------------------------- |
+| Coffee | ☕    | Warm and light            |
+| Dark   | 🌙    | Easy on the eyes at night |
+| Banana | 🍌    | Bright and cheerful       |
+| Sky    | 🪐    | A dreamy sunset           |
 
 ---
 
-## 🧠 How It Works
+<div align="center">
 
-1. **Add tasks** using the input field
-2. **Toggle completion** by clicking the checkbox
-3. **Delete tasks** with the X button
-4. **Filter tasks** by All, Active, or Completed
-5. **Switch themes** by clicking the icon in the top right
-6. **All data saved** automatically to local storage
+<br />
 
----
+One task, one sip ☕
 
-## 🛠️ Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/KausarShangareeva/js-project-todo.git
-
-# Navigate to project
-cd js-project-todo
-
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-```
-
----
-
-## 📄 License
-
-This project is free for educational use.
+</div>
