@@ -65,7 +65,7 @@
 ## 📁 Project Structure
 
 ```
-js-project-todo/
+technigo-todo-app/
 └── src/
     ├── components/          # Tasks, filters, header, theme switch
     ├── stores/
@@ -81,8 +81,8 @@ js-project-todo/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/js-project-todo.git
-cd js-project-todo
+git clone https://github.com/KausarShangareeva/technigo-todo-app.git
+cd technigo-todo-app
 ```
 
 **2. Install dependencies**
